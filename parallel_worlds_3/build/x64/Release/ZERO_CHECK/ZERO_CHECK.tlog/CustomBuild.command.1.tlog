@@ -1,0 +1,10 @@
+^C:\USERS\YOGES\ONEDRIVE\DOCUMENTS\MAI 1ST SEMESTER\PROGRAMMING LAB\OPENCV_PREVIEW\PARALLEL_WORLDS_3\BUILD\CMAKEFILES\5F706E23951892EC84DD015DCB02256C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/yoges/OneDrive/Documents/MAI 1St Semester/PRogramming LAB/opencv_preview/parallel_worlds_3/src" "-BC:/Users/yoges/OneDrive/Documents/MAI 1St Semester/PRogramming LAB/opencv_preview/parallel_worlds_3/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/yoges/OneDrive/Documents/MAI 1St Semester/PRogramming LAB/opencv_preview/parallel_worlds_3/build/parallel_worlds_3.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
